@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>Jeremia Adolfo · IT Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <div class="header-bar">
+    <div class="header-container">
+      <div class="nav-buttons">
+        <a href="index.html" class="nav-btn active">Home</a>
+        <a href="objectives.html" class="nav-btn">Objective</a>
+        <a href="skills.html" class="nav-btn">Skills</a>
+        <a href="projects.html" class="nav-btn">Projects</a>
+        <a href="contact.html" class="nav-btn">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <main class="main-content">
+    <header class="page-header-home">
+      <div class="container">
+        <div class="header-flex" style="flex-direction: column; align-items: center;">
+          <div class="profile-image-wrapper" style="margin-bottom: 1.5rem;">
+            <img src="main.png" alt="Jeremia Adolfo profile" class="profile-image" onclick="openModal(this)">
+          </div>
+          <div class="profile-text" style="text-align: center;">
+            <h1>Jeremia Adolfo</h1>
+            <p class="badge">BS Information Technology <span>· 3rd Year</span></p>
+            <p class="tagline">Madridejos, Cebu, Philippines</p>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content" style="justify-content: center;">
+        <a href="https://www.facebook.com/jeremia.adolfo.7" target="_blank" class="footer-social-link" aria-label="Facebook">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="mailto:jeremiaadolfo8@gmail.com" class="footer-social-link" aria-label="Gmail">
+          <i class="fab fa-google"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal for Image Zoom -->
+  <div id="imageModal" class="modal" onclick="closeModal()">
+    <span class="close-modal" onclick="closeModal()">&times;</span>
+    <img class="modal-content" id="modalImage">
+  </div>
+
+  <script>
+    // Image zoom functions
+    function openModal(img) {
+      const modal = document.getElementById('imageModal');
+      const modalImg = document.getElementById('modalImage');
+      modal.style.display = "block";
+      modalImg.src = img.src;
+    }
+
+    function closeModal() {
+      document.getElementById('imageModal').style.display = "none";
+    }
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        closeModal();
+      }
+    });
+  </script>
+</body>
+</html>
